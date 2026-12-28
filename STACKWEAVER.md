@@ -6,9 +6,9 @@ Read `LICENSE` in the repository at the tag or commit you use. Component reposit
 
 ## Official builds
 
-Official builds can include Stackweaver Core. The license for a component's public source describes that source. Read the notices and terms that accompany the build for its bundled components and permitted uses.
+An official build can bundle software under several licenses. The license in a component repository covers the source identified by that license. Read the applicable license and notices packaged with the build you use.
 
-For builds containing Core under the Business Source License 1.1, the [Stackweaver license terms](https://github.com/vhco-pro/stackweaver-api/blob/0526ad4f6034d0d62f31004b239277e4dccf67c1/LICENSE) describe the production self-hosting grant and its limits on managed services. The license for the version you use governs that version.
+The [Stackweaver distribution terms for this release line](https://github.com/vhco-pro/stackweaver-api/blob/0526ad4f6034d0d62f31004b239277e4dccf67c1/LICENSE) describe production self-hosting and the limits on offering the covered software as a managed service. Refer to the terms shipped with your release for the applicable grant.
 
 ## Name and logo
 
