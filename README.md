@@ -6,7 +6,7 @@ Org-wide community health files and reusable workflows for all
 GitHub uses these files for repositories owned by `vhco-pro`. A valid local
 issue form or chooser configuration replaces the entire inherited chooser.
 GitHub resolves security, support, and contribution files separately.
-Product-specific policies belong with the product.
+Each project maintains its own usage documentation.
 
 ## What lives here
 
@@ -14,10 +14,11 @@ Product-specific policies belong with the product.
 |------|---------|
 | `profile/README.md`                       | Organization profile and project index |
 | `SECURITY.md`                             | Default private reporting instructions |
-| `CONTRIBUTING.md`                         | Contribution flow for both repo models: standard PR-taking repos, and the bot-synced Stackweaver mirrors |
+| `CONTRIBUTING.md`                         | Contribution and issue reporting |
 | `CODE_OF_CONDUCT.md`                      | Contributor Covenant 2.1 |
 | `SUPPORT.md`                              | How to get help |
-| `TRADEMARK.md`                            | Trademark scope for the org, and the Stackweaver™ Trademark Policy |
+| `TRADEMARK.md`                            | Organization naming and brand policy |
+| [`STACKWEAVER.md`](STACKWEAVER.md)         | Stackweaver distribution terms and attribution |
 | `.github/ISSUE_TEMPLATE/*.yml`            | Inherited issue forms |
 | `.github/PULL_REQUEST_TEMPLATE.md`        | Inherited PR template |
 | `.github/dependabot.yml`                  | Dependabot config for this repo itself |

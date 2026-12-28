@@ -17,7 +17,7 @@ Open-source tooling. Makers of [Stackweaver](https://stackweaver.sh).
 
 <img src="https://raw.githubusercontent.com/vhco-pro/.github/main/profile/assets/stackweaver.png" alt="Stackweaver" width="110" align="right" />
 
-A self-hostable alternative to Terraform Cloud and Ansible AWX. It runs OpenTofu and Ansible from one control plane and is API-compatible with Terraform Cloud/Enterprise tooling.
+Run OpenTofu and Ansible on your own infrastructure with Stackweaver. Deploy one control plane for multiple organizations on Kubernetes or with Docker Compose. Manage workspaces, job templates, and schedules with the Stackweaver Terraform provider.
 
 ```bash
 helm install stackweaver oci://ghcr.io/vhco-pro/charts/stackweaver --version <X.Y.Z>
@@ -36,9 +36,7 @@ helm install stackweaver oci://ghcr.io/vhco-pro/charts/stackweaver --version <X.
 | Zitadel bootstrap         | [`stackweaver-zitadel-init`](https://github.com/vhco-pro/stackweaver-zitadel-init) | [![Scorecard](https://api.scorecard.dev/projects/github.com/vhco-pro/stackweaver-zitadel-init/badge)](https://scorecard.dev/viewer/?uri=github.com/vhco-pro/stackweaver-zitadel-init) |
 | Secret bootstrap          | [`stackweaver-secrets-init`](https://github.com/vhco-pro/stackweaver-secrets-init) | [![Scorecard](https://api.scorecard.dev/projects/github.com/vhco-pro/stackweaver-secrets-init/badge)](https://scorecard.dev/viewer/?uri=github.com/vhco-pro/stackweaver-secrets-init) |
 
-The `stackweaver-*` repositories above are release mirrors published from the Stackweaver source tree. They take issues, not pull requests.
-
-**Ecosystem** - developed in the open, pull requests welcome:
+**Ecosystem**
 
 | Repo | What it is |
 |------|------------|
@@ -73,6 +71,6 @@ The `stackweaver-*` repositories above are release mirrors published from the St
 
 ## Contributing and security
 
-Pull requests are welcome everywhere except the Stackweaver release mirrors. Start with [CONTRIBUTING](https://github.com/vhco-pro/.github/blob/main/CONTRIBUTING.md), ask questions through [SUPPORT](https://github.com/vhco-pro/.github/blob/main/SUPPORT.md), and report vulnerabilities through [SECURITY](https://github.com/vhco-pro/.github/blob/main/SECURITY.md). Releases are signed with cosign keyless (Sigstore) and carry SLSA build provenance.
+For project questions and contributions, start with [CONTRIBUTING](https://github.com/vhco-pro/.github/blob/main/CONTRIBUTING.md), ask questions through [SUPPORT](https://github.com/vhco-pro/.github/blob/main/SUPPORT.md), and report vulnerabilities through [SECURITY](https://github.com/vhco-pro/.github/blob/main/SECURITY.md). Releases are signed with cosign keyless (Sigstore) and carry SLSA build provenance.
 
-<sub>Licences vary per repository, see each `LICENSE`. Stackweaver™ is a trademark of VH & Co ([policy](https://github.com/vhco-pro/.github/blob/main/TRADEMARK.md)). [contact@vhco.pro](mailto:contact@vhco.pro)</sub>
+<sub>[contact@vhco.pro](mailto:contact@vhco.pro)</sub>
