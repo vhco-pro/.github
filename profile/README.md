@@ -36,8 +36,6 @@ helm install stackweaver oci://ghcr.io/vhco-pro/charts/stackweaver --version <X.
 | Zitadel bootstrap         | [`stackweaver-zitadel-init`](https://github.com/vhco-pro/stackweaver-zitadel-init) | [![Scorecard](https://api.scorecard.dev/projects/github.com/vhco-pro/stackweaver-zitadel-init/badge)](https://scorecard.dev/viewer/?uri=github.com/vhco-pro/stackweaver-zitadel-init) |
 | Secret bootstrap          | [`stackweaver-secrets-init`](https://github.com/vhco-pro/stackweaver-secrets-init) | [![Scorecard](https://api.scorecard.dev/projects/github.com/vhco-pro/stackweaver-secrets-init/badge)](https://scorecard.dev/viewer/?uri=github.com/vhco-pro/stackweaver-secrets-init) |
 
-The `stackweaver-*` repositories above are release mirrors published from the Stackweaver source tree. They take issues, not pull requests.
-
 **Ecosystem** - developed in the open, pull requests welcome:
 
 | Repo | What it is |
